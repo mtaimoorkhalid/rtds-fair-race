@@ -2,7 +2,7 @@
 
 Do deep learning models predict survival better than classic ones when both get the same data, the same tuning budget and the same scoring? We compared four models on three medical datasets.
 
-Course project for RTDS HT2026, Group 14.
+Course project for RTDS HT2026, Group 14. The [poster](poster.pdf) has the whole project on one page.
 
 ![C-index and IBS per model and dataset](results/fig_results.png)
 
@@ -13,6 +13,7 @@ Neither deep model beat a tuned random survival forest (RSF).
 - **DeepHit** ranks patients about as well as RSF. Its C-index is 0.005 higher on average, which is not significant (p = 0.61). Its probabilities are worse: IBS is 0.010 higher (p = 0.001), and it fails the calibration test on all 5 SUPPORT splits.
 - **DeepSurv** is behind RSF on both: C-index 0.013 lower (p = 0.008), IBS 0.003 higher (p = 0.005).
 - **RSF** has the lowest mean IBS on all three datasets.
+- **Calibration:** out of 15 test runs each, the number that failed the D-calibration test (p < 0.05) was 0 for CoxPH, 1 for RSF, 4 for DeepSurv and 10 for DeepHit.
 
 Mean over 5 splits, C-index (higher is better) / IBS (lower is better):
 
