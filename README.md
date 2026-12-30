@@ -74,3 +74,7 @@ The runners skip every dataset and split already in `results/`, so a stopped run
 ## Who did what
 
 Muhammad Taimoor Khalid: the deep models. [Usama077](https://github.com/Usama077): the classic models. The data, splits, scoring and statistics code is shared.
+
+## License
+
+All rights reserved. You can read the code, but if you want to use any of it, please ask us first and give us credit. See [LICENSE](LICENSE).
