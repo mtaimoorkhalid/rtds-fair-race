@@ -77,4 +77,4 @@ Muhammad Taimoor Khalid: the deep models. [Usama077](https://github.com/Usama077
 
 ## License
 
-All rights reserved. You can read the code, but if you want to use any of it, please ask us first and give us credit. See [LICENSE](LICENSE).
+You're welcome to read the code and learn from it. If you'd like to use it in your own project, please send us a message first. We're happy to hear from you. The details are in the [LICENSE](LICENSE) file.
